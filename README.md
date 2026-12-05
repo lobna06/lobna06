@@ -41,9 +41,9 @@ My part: LLM, NLP and RAG features, and a real-time compliance scoring engine (*
 `LLM` `NLP` `RAG` `Python` → *private repository*
 
 **🩺 Alzheimer's disease detection with an MLOps pipeline** · ESPRIT team project, 2025
-Modular classification pipeline on 5,000+ patient records with a FastAPI prediction service.
-My part: the Decision Tree model branch and pipeline contributions; automated versioning and deployment (**−40 %** retraining time).
-`Scikit-learn` `MLflow` `FastAPI` `Makefile` → [Projet_MLOps](https://github.com/NOT4TODAY1/Alzheimer-s-Disease-Detection-MLOps-)
+Six classifiers compared on 2,149 patient records, with MLflow tracking and a FastAPI prediction service.
+My part: the Decision Tree model, tuned with GridSearchCV; best model of the team comparison (**test accuracy 0.951, F1 0.934**).
+`Scikit-learn` `MLflow` `FastAPI` `Makefile` → [lobna06/alzheimer-detection-mlops](https://github.com/lobna06/alzheimer-detection-mlops)
 
 **🤖 Multi-agent system for autonomous MLOps pipelines** · *in progress*
 LLM agents that monitor an ML pipeline, decide on actions and handle errors.
