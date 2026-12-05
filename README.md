@@ -4,8 +4,8 @@
 
 I build AI applications end to end, from the data and the model to the API and the interface: RAG systems, LLM agents, computer vision and MLOps pipelines.
 
-> 🎯 **Looking for a 6-month end-of-studies internship (PFE) from January 2027**
-> Data Science · Generative AI / LLM · RAG · AI agents · Machine Learning · MLOps
+> 🎯 **Looking for a 6-month end-of-studies internship (PFE) from January 2027**<br>
+> Data Science · Generative AI / LLM · RAG · AI agents · Machine Learning · MLOps<br>
 > Île-de-France or Toulouse · [LinkedIn](https://www.linkedin.com/in/lobna-ben-youssef) · [lobna.ben-youssef@etu.cyu.fr](mailto:lobna.ben-youssef@etu.cyu.fr)
 
 ---
