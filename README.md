@@ -33,7 +33,7 @@ My part: the Decision Tree model, tuned with GridSearchCV; best model of the tea
 **📄 BailClair: RAG-based rental agreement analyzer** · team project, 2026–2027
 Analyses leases (PDF, photos) to flag illegal or potentially abusive clauses, with legal references.
 My part: contributed to the RAG pipeline (embeddings, Qdrant, n8n workflows) and evaluated retrieval on 30 annotated queries: **Hit@3 0.97, MRR 0.844** with the chosen chunking strategy.
-`RAG` `Qdrant` `Gemini` `n8n` `FastAPI` `Docker` → *repository coming soon*
+`RAG` `Qdrant` `Gemini` `n8n` `React` `Docker` → [lobna06/bailclair](https://github.com/lobna06/bailclair)
 
 **🛰️ AI-enhanced digital twin for smart-city and drone mobility** · CY Tech team project, 2026
 A virtual copy of a Cergy district that simulates road traffic and delivery drones, predicts congestion with ML and compares mobility scenarios.
