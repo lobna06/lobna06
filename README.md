@@ -1,51 +1,56 @@
 <h1 align="left">Lobna Ben Youssef</h1>
 
-**Data Science & Generative AI engineering student** · ESPRIT (Tunis) · exchange semester at CY Tech (Cergy, France)
+**Data Science & AI engineering student** · ESPRIT (Tunis) · exchange semester at CY Tech (Cergy, France)
 
-I build AI applications end to end, from the data and the model to the API and the interface: RAG systems, LLM agents, computer vision and MLOps pipelines.
+I build applied AI end to end, from the data and the model to the API and the interface: LLM agents, RAG systems, machine learning on health data, computer vision and dashboards.
 
 > 🎯 **Looking for a 6-month end-of-studies internship (PFE) from January 2027**<br>
-> Data Science · Generative AI / LLM · RAG · AI agents · Machine Learning · MLOps<br>
+> Data Science · Machine Learning · Generative AI / LLM · RAG · AI agents · MLOps · AI for health<br>
 > Île-de-France or Toulouse · [LinkedIn](https://www.linkedin.com/in/lobna-ben-youssef) · [lobna.ben-youssef@etu.cyu.fr](mailto:lobna.ben-youssef@etu.cyu.fr)
 
----
-
-### What I work on
-
-| | |
-|---|---|
-| **LLM & RAG** | Retrieval pipelines with embeddings and vector databases (Qdrant, FAISS), evaluated with retrieval metrics (Hit@k, MRR), LLM agents and multi-agent systems |
-| **Machine & Deep Learning** | Classification and model comparison (Scikit-learn), computer vision in PyTorch (ViT, ResNet, image captioning), anomaly detection |
-| **Shipping it** | FastAPI services, React front ends, Docker, Git, n8n workflows, MLOps (versioning, retraining, deployment) |
-| **Data & BI** | Python (Pandas, NumPy), SQL, data quality, Power BI and Tableau reports |
+![Python](https://img.shields.io/badge/Python-1F3A5F?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-1F3A5F?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1F3A5F?style=flat-square&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1F3A5F?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-1F3A5F?style=flat-square&logo=react&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1F3A5F?style=flat-square&logo=docker&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-1F3A5F?style=flat-square&logo=mlflow&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-1F3A5F?style=flat-square&logo=n8n&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-1F3A5F?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-1F3A5F?style=flat-square&logo=powerbi&logoColor=white)
 
 ---
 
 ### Selected projects
 
-> All of these are **team projects**. Each card says what *I* did.
-
-**🧠 Overfitted: AI-powered fashion e-commerce platform** · HexaMind team, ESPRIT, 2025–2026
-Product captioning, visual search and text-to-speech behind a fashion shop.
-My part: image captioning model (ViT-B/16 encoder + LSTM / Transformer decoder, **BLEU-4 25.0**), visual similarity search (ViT embeddings + **FAISS**, top-6), FastAPI backend.
-`PyTorch` `ViT` `FAISS` `FastAPI` `React` `Docker` → [DeepHexaMind/deep](https://github.com/DeepHexaMind/deep)
-
-**📄 BailClair: RAG-based rental agreement analyzer** · team project, 2026–2027
-Analyses leases (PDF, photos) to flag illegal or potentially abusive clauses, with legal references.
-My part: contributed to the RAG pipeline (embeddings, Qdrant, n8n workflows) and evaluated retrieval on 30 queries: **Hit@3 0.97, MRR 0.844** with the chosen chunking strategy.
-`RAG` `Qdrant` `Gemini` `n8n` `React` `Docker` → *repository link coming soon*
-
-**💊 ALIA: AI avatar platform for pharmaceutical sales training** · ESPRIT team project, 2025–2026
-Conversational avatars that train 50+ pharmaceutical sales reps.
-My part: LLM, NLP and RAG features, and a real-time compliance scoring engine (**95 %** compliance rate, **−65 %** training time).
-`LLM` `NLP` `RAG` `Python` → *private repository*
+> These are **team projects** unless stated otherwise. Each card says what *I* did.
 
 **🩺 Alzheimer's disease detection with an MLOps pipeline** · ESPRIT team project, 2025
 Six classifiers compared on 2,149 patient records, with MLflow tracking and a FastAPI prediction service.
 My part: the Decision Tree model, tuned with GridSearchCV; best model of the team comparison (**test accuracy 0.951, F1 0.934**).
-`Scikit-learn` `MLflow` `FastAPI` `Makefile` → [lobna06/alzheimer-detection-mlops](https://github.com/lobna06/alzheimer-detection-mlops)
+`Scikit-learn` `MLflow` `FastAPI` `Healthcare` → [lobna06/alzheimer-detection-mlops](https://github.com/lobna06/alzheimer-detection-mlops)
 
-**🤖 Multi-agent system for autonomous MLOps pipelines** · *in progress*
+**📄 BailClair: RAG-based rental agreement analyzer** · team project, 2026–2027
+Analyses leases (PDF, photos) to flag illegal or potentially abusive clauses, with legal references.
+My part: contributed to the RAG pipeline (embeddings, Qdrant, n8n workflows) and evaluated retrieval on 30 annotated queries: **Hit@3 0.97, MRR 0.844** with the chosen chunking strategy.
+`RAG` `Qdrant` `Gemini` `n8n` `FastAPI` `Docker` → *repository coming soon*
+
+**🛰️ AI-enhanced digital twin for smart-city and drone mobility** · CY Tech team project, 2026
+A virtual copy of a Cergy district that simulates road traffic and delivery drones, predicts congestion with ML and compares mobility scenarios.
+My part: the decision dashboard (first in Streamlit, then a React + Plotly app served by a FastAPI API: overview, city map, scenarios, AI model and decision pages), its tests and the team's project and setup guides.
+`React` `TypeScript` `Plotly` `FastAPI` `Docker` → [alouiOussema/digital-twins](https://github.com/alouiOussema/digital-twins)
+
+**🧠 Overfitted: AI-powered fashion e-commerce platform** · HexaMind team, ESPRIT, 2025–2026
+Product captioning, visual search and body-type recommendations behind a fashion shop.
+My part: image captioning model (ViT-B/16 encoder with LSTM / Transformer decoders), visual similarity search (ViT embeddings + **FAISS**, top-6), FastAPI backend.
+`PyTorch` `ViT` `FAISS` `FastAPI` `React` → [DeepHexaMind/deep](https://github.com/DeepHexaMind/deep)
+
+**💊 ALIA: AI avatar platform for pharmaceutical sales training** · ESPRIT team project with the company Vital, 2025–2026
+Conversational avatars that train 50+ pharmaceutical sales reps.
+My part: LLM, NLP and RAG features, and a real-time compliance scoring engine (**95 %** compliance rate, **−65 %** training time).
+`LLM` `NLP` `RAG` `Python` → *private repository*
+
+**🤖 Multi-agent system for autonomous MLOps pipelines** · personal project, *in progress*
 LLM agents that monitor an ML pipeline, decide on actions and handle errors.
 `Python` `LLM` `Multi-agent systems` `MLOps`
 
@@ -54,37 +59,25 @@ LLM agents that monitor an ML pipeline, decide on actions and handle errors.
 ### Experience
 
 **Data Science intern, SERMA International** (Tunisia) · Jul–Sep 2026
-LLM agent prototype that drafts the "Objective" field of each test case for verification engineers, and a Python pipeline that extracts Robot Framework test results and generates traceable test procedures.
+LLM agent prototype that drafts the "Objective" field of each test case, reviewed and validated by the verification engineer, and a Python pipeline that extracts Robot Framework test results and generates traceable test procedures.
 
 **Data Science intern, ESPRIT Innovation Lab** (Tunis) · Jun–Aug 2025
 Analysed 3 datasets (10,000+ rows), compared 4 ML models, 6+ visual reports, +20 % data quality.
 
 ---
 
-### Tech stack
+### What I work with
 
-![Python](https://img.shields.io/badge/Python-1F3A5F?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-1F3A5F?style=flat-square&logo=mysql&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-1F3A5F?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1F3A5F?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-1F3A5F?style=flat-square&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-1F3A5F?style=flat-square&logo=pandas&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-1F3A5F?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-1F3A5F?style=flat-square&logo=react&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1F3A5F?style=flat-square&logo=docker&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-1F3A5F?style=flat-square&logo=n8n&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-1F3A5F?style=flat-square&logo=powerbi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1F3A5F?style=flat-square&logo=git&logoColor=white)
+| | |
+|---|---|
+| **LLM, RAG & agents** | Retrieval pipelines (embeddings, Qdrant, FAISS) evaluated with Hit@k and MRR, Gemini, prompt engineering, LLM agents with human validation, n8n workflows |
+| **Machine learning** | Classification and model comparison (Scikit-learn, GridSearchCV), anomaly detection, SHAP (coursework notebooks and small school projects) |
+| **Deep learning & vision** | PyTorch, TensorFlow, ViT, ResNet, image captioning, BLIP, MediaPipe |
+| **Shipping it** | FastAPI, React, Docker, MLflow, Git, tests |
+| **Data & BI** | Python (Pandas, NumPy), SQL, data quality, Power BI and Tableau |
 
-Also: Qdrant, FAISS, Gemini, Transformers, MLflow, Robot Framework, Tableau, Java, C, C++, Spring Boot, Symfony.
+Also: Transformers, Robot Framework, Java, C, C++, Spring Boot, Symfony.
 
----
-
-### Certifications
-
-- Building Transformer-Based NLP Applications, NVIDIA DLI (2026)
-- AI for Anomaly Detection, NVIDIA DLI (2026)
-- Fundamentals of Deep Learning, NVIDIA DLI (2025)
-- AWS Academy Cloud Foundations (2026)
+**Certifications:** NVIDIA DLI (Transformer-based NLP, AI for anomaly detection, Fundamentals of deep learning) · AWS Academy Cloud Foundations
 
 **Languages:** French C1 · English C1 · Arabic (native) · Turkish and Italian (intermediate)
