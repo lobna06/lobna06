@@ -25,6 +25,11 @@ I build applied AI end to end, from the data and the model to the API and the in
 
 > These are **team projects** unless stated otherwise. Each card says what *I* did.
 
+**💊 ALIA: AI avatar that trains pharmaceutical medical representatives** · ESPRIT team project for VITAL SA, 2025–2026
+A talking AI avatar plays the doctor so that 50+ medical representatives can rehearse their visits. Each simulated visit is scored step by step (opening, probing, summary, objections, arguments, closing) with a compliance check, and managers follow their team's progress in real time.
+My part: LLM, NLP and RAG features of the conversational avatars, and contribution to the real-time compliance scoring engine. Results: **95 %** compliance rate, **−65 %** training time.
+`LLM` `NLP` `RAG` `Python` → private repository (client contract) · [demo screenshots](https://github.com/hazemmrad17/alia-portfolio)
+
 **🩺 Alzheimer's disease detection with an MLOps pipeline** · ESPRIT team project, 2025
 Six classifiers compared on 2,149 patient records, with MLflow tracking and a FastAPI prediction service.
 My part: the Decision Tree model, tuned with GridSearchCV; best model of the team comparison (**test accuracy 0.951, F1 0.934**).
@@ -38,17 +43,12 @@ My part: contributed to the RAG pipeline (embeddings, Qdrant, n8n workflows) and
 **🛰️ AI-enhanced digital twin for smart-city and drone mobility** · CY Tech team project, 2026
 A virtual copy of a Cergy district that simulates road traffic and delivery drones, predicts congestion with ML and compares mobility scenarios.
 My part: the decision dashboard (first in Streamlit, then a React + Plotly app served by a FastAPI API: overview, city map, scenarios, AI model and decision pages), its tests and the team's project and setup guides.
-`React` `TypeScript` `Plotly` `FastAPI` `Docker` → [alouiOussema/digital-twins](https://github.com/alouiOussema/digital-twins)
+`React` `Plotly` `FastAPI` `Docker` → [alouiOussema/digital-twins](https://github.com/alouiOussema/digital-twins)
 
 **🧠 Overfitted: AI-powered fashion e-commerce platform** · HexaMind team, ESPRIT, 2025–2026
 Product captioning, visual search and body-type recommendations behind a fashion shop.
 My part: image captioning model (ViT-B/16 encoder with LSTM / Transformer decoders), visual similarity search (ViT embeddings + **FAISS**, top-6), FastAPI backend.
 `PyTorch` `ViT` `FAISS` `FastAPI` `React` → [DeepHexaMind/deep](https://github.com/DeepHexaMind/deep)
-
-**💊 ALIA: AI avatar platform for pharmaceutical sales training** · ESPRIT team project with the company Vital, 2025–2026
-Conversational avatars that train 50+ pharmaceutical sales reps.
-My part: LLM, NLP and RAG features, and a real-time compliance scoring engine (**95 %** compliance rate, **−65 %** training time).
-`LLM` `NLP` `RAG` `Python` → *private repository*
 
 **🤖 Multi-agent system for autonomous MLOps pipelines** · personal project, *in progress*
 LLM agents that monitor an ML pipeline, decide on actions and handle errors.
